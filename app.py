@@ -1384,7 +1384,7 @@ with gr.Blocks(title="OCR") as demo:
 
             with gr.Column(scale=1):
                 analyzed_image_output = gr.Image(
-                    label="Analyzed image with detected boxes",
+                    label="Analyzed image",
                     type="numpy",
                     interactive=False,
                 )
