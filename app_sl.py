@@ -1624,7 +1624,7 @@ def render_app_tab() -> None:
 
     with row2_col2:
         render_image_output(
-            "Analyzed image with detected boxes",
+            "Analyzed image",
             st.session_state.analyzed_image,
         )
 
